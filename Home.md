@@ -10,15 +10,14 @@ WWW: http://www.labp.htwk-leipzig.de
 ## Overview
 ---
 
-* ### [Features](Features)
-* ### [Screenshots](Screenshots)
-* ### [Download & Installation](Download%20%26%20Installation)
-* ### [Development Setup](Development%20Setup)
-* ### [API Documentation](API%20Documentation)
-* ### Real-time Streaming
-    * ### [MNE Realt-time Server on Neuromag Linux](MNE%20Realt-time%20Server%20on%20Neuromag%20Linux)
-    * ### [FieldTrip Buffer Server on Neuromag Linux](FieldTrip%20Buffer%20Server%20on%20Neuromag%20Linux)
-
+* [Features](Features)
+* [Screenshots](Screenshots)
+* [Download & Installation](Download%20%26%20Installation)
+* [Development Setup](Development%20Setup)
+* [API Documentation](API%20Documentation)
+* Real-time Streaming
+    * [MNE Realt-time Server on Neuromag Linux](MNE%20Realt-time%20Server%20on%20Neuromag%20Linux)
+    * [FieldTrip Buffer Server on Neuromag Linux](FieldTrip%20Buffer%20Server%20on%20Neuromag%20Linux)
 
 ## Publications
 ---
