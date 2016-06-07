@@ -72,7 +72,7 @@ Please choose one way and follow the instructions on the [OpenWalnut website](ht
 
 3. Check out the NA-Online repository
 
-        hg clone https://bitbucket.org/labp/na-online_ow-toolbox na-online_ow-toolbox  
+        git clone https://github.com/labp/na-online_ow-toolbox  
 
 4. Change directory to repository
 
