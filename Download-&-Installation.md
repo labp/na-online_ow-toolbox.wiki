@@ -17,7 +17,7 @@ NA-Online is not a stand-alone application. It requires OpenWalnut 1.4 or later.
 ---
 
 * Setup OpenWalnut 1.4 or later (with header/dev files)
-* Clone repository: ``hg clone https://bitbucket.org/labp/na-online_ow-toolbox``
+* Clone repository: ``git clone https://github.com/labp/na-online_ow-toolbox``
 * Download/Compile/Setup dependencies:
     - via: ``apt-get install ...``
         - Eigen3
